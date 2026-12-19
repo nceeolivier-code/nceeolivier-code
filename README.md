@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Olivier 👋
 
-<!--
-**nceeolivier-code/nceeolivier-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer building practical web applications with Python and Django. Exploring machine learning, computer vision, and forecasting.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [NextGen E-Commerce](https://github.com/nceeolivier-code/nextgen-ecommerce)
+
+A Django e-commerce platform built for Rwanda, featuring an MTN Mobile Money payment workflow, inventory management, and a staff dashboard.
+
+## Areas I'm exploring
+
+- Python and full-stack web development
+- Machine learning and deep learning
+- Computer vision and forecasting
